@@ -1,0 +1,1 @@
+import type {CapacitorConfig} from "@capacitor/cli";const config:CapacitorConfig={appId:"com.pixelstudio.ai",appName:"Pixel Studio AI",webDir:"dist"};export default config;
